@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="email-stage">
+        <div class="email-text">hey bestie! you've got new emails</div>
+        <div class="envelope" id="envelope" onclick="openEnvelope()">
+            <div class="heart"></div>
+        </div>
+    </div>
+
+    <div id="celebration-stage">
+        <div class="balloon-container">
+            <div class="balloon">H</div>
+            <div class="balloon">A</div>
+            <div class="balloon">P</div>
+            <div class="balloon">P</div>
+            <div class="balloon">Y</div>
+            <div class="balloon">B</div>
+            <div class="balloon">I</div>
+            <div class="balloon">R</div>
+            <div class="balloon">T</div>
+            <div class="balloon">H</div>
+            <div class="balloon">D</div>
+            <div class="balloon">A</div>
+            <div class="balloon">Y</div>
+
+            <img src="5208807273281559280.jpg" alt="Memory Left 1" class="side-photo photo-left-1">
+        <img src="282d2597-d890-4c9c-9078-b60d4bf004ce.jpg" alt="Memory Left 2" class="side-photo photo-left-2">
+
+        <img src="69a929ff-4233-4250-96af-336a5126955a.jpg" alt="Memory Right 1" class="side-photo photo-right-1">
+        <img src="5208807273281559283.jpg" alt="Memory Right 2" class="side-photo photo-right-2">
+        </div>
+
+        <div class="cake-container" id="main-cake" onclick="triggerCelebration()">
+            <div class="cake-candle">
+                <div class="cake-flame"></div>
+            </div>
+            <div class="cake-layer layer-top"></div>
+            <div class="cake-layer layer-middle"></div>
+            <div class="cake-layer layer-bottom"></div>
+        </div>
+    </div>
+
+    <div id="letter-stage">
+        <img src="5df51ed7-7dc9-4627-aaad-e834003e7a9c.jpg" alt="Birthday Person" class="profile-pic">
+        
+        <h2>Happy Birthday, My Bestie!❤️</h2>
+        <div class="letter-text">
+            Being with you is truly one of the best things that has ever happened to me. From the moment you came into my life, everything started to feel brighter and more meaningful. Thank you for loving me the way you do, for supporting me even when things are difficult, and for always reminding me that I'm not alone. You make ordinary days feel special just by being there.
+        </div>
+    </div>
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
